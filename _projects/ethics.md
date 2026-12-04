@@ -3,7 +3,7 @@ layout: project
 title: MAE 4300
 description: Class project 
 technologies: [NA]
-image: /assets/images/grinder.png
+image: /assets/images/boeing.jpeg
 ---
 I learned a lot from this class.
 Throughout Weeks 7–9, I learned that engineering involves more than just designing something that works. The Boeing 737 MAX case showed me how company pressure, poor communication, and putting profits before safety can lead to serious consequences. It also made me realize how important it is for engineers to speak up when they notice something wrong.
